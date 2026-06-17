@@ -1,0 +1,81 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /*define 3 colunas de igual tamanho */
+    grid-template-rows: repeat(3, 1fr); /*define 3 linhas de igual tamanho */
+    width: 70%;
+    height: 600px;
+    margin: 0 auto;
+    gap: 20px; /* Espaçamento entre as células (div's) */
+}
+
+.inglaterra{background-color: rgb(81, 97, 247);}
+
+.inglaterra:hover{
+    background-color: rgb(0, 0, 255);
+}
+
+.brasil{background-color: rgb(245, 234, 87);}
+
+.brasil:hover{
+    background-color: rgb(255, 255, 0);
+}
+
+
+.japao{background-color: rgb(207, 39, 39);}
+
+.japao:hover{
+    background-color: rgb(255, 0, 0);
+}
+
+.canada{background-color: rgb(255, 116, 116);}
+
+.canada:hover{
+    background-color: rgb(255, 0, 0);
+}
+
+.noruega{background-color: #fc91fc; opacity: 0.5;}
+
+.noruega:hover{
+    background-color: rgb(255, 0, 255);
+}
+
+.china{background-color: rgb(255, 0, 0) ;}
+
+.china:hover{
+    background-color: rgb(90, 35, 35);
+}
+
+.alemanha{background-color: rgba(0, 255, 0, 0.671);}
+
+.alemanha:hover{
+    background-color: rgb(0, 255, 0);
+
+}
+
+.colombia{background-color: rgb(0, 0, 255);}
+
+.colombia:hover{
+    background-color: rgb(40, 40, 156);
+}
+
+.chile{background-color: rgb(255, 255, 0);}
+
+.chile:hover{
+    background-color: rgb(190, 190, 68);
+}
+
+
+/* Alinhamento ao centro */
+.pais{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    cursor: pointer; /* muda o cursor para mãozinho */
+}
+
+
+.pais:hover{
+    transform: scale(1.02); /* Aumenta o tamanho da div em 5% ao passar o mouse por cima */
+    transition: transform 0.3s ease
+}
